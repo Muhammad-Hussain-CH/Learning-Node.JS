@@ -1,0 +1,9 @@
+How to push every new lecture from now on:
+
+Create your next lecture folder and files
+In terminal, go to root folder:
+cd "F:\Starup\Node"
+Run:
+git add .
+git commit -m "Add Lec 04 ..."
+git push
